@@ -24,8 +24,8 @@ zeraTexto();
 	var _fonteMenu			= fnt_fonteMenor;
 	var _corMenu			= c_white;
 	var _corSecund			= c_white;
-	var _corSelec			= c_red;
-	var _corSelecSecund		= c_maroon;
+	var _corSelec			= c_yellow;
+	var _corSelecSecund		= c_yellow;
 	var _alinhamentoVMenu	= fa_middle;
 	var _alinhamentoHMenu	= fa_left;
 	var _alinhamentoHTitulo	= fa_middle;
@@ -38,8 +38,8 @@ zeraTexto();
 	var _mouseY		= device_mouse_y_to_gui(0);
 	
 	//valor do efeito Stretch para x e y
-	var _xScaVal	= 1.5;
-	var _yScaVal	= 0.5;
+	var _xScaVal	= 1.3;
+	var _yScaVal	= 0.7;
 	
 	//velocidade do efeito Stretch
 	var _vellerp	= 0.3;
