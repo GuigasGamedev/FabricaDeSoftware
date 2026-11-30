@@ -1,3 +1,5 @@
+window_set_fullscreen(1);
+
 function criaObjeto(_case){
 
 	//fazer codigo para definir quais obstaculos vao surgir
