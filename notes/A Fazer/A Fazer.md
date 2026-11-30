@@ -64,9 +64,6 @@ Resolver "Tremida" da rua - provavelmente é algo relacionado ao vsync
 Melhorias{
 
 	Melhorar as cores das sprites{
-		Melhorar cores da cenoura
-		Melhorar a "aura"
-		Trocar o chocolate por hamburguer
 		Melhorar os coletaveis - Feito
 	}
 	Fazer mais particulas{

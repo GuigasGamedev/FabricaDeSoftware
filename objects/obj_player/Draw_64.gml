@@ -45,7 +45,7 @@ draw_sprite_ext(spr_hpBorda, 0, _xDraw, _yDraw, 1, 1, 0, c_white, 1);
 //Desenhando moedas coletadas
 
 var _telaW = display_get_width();
-var _xMoeda = _telaW - 850;
+var _xMoeda = _telaW - 900;
 
 //show_debug_message(_xMoeda);
 

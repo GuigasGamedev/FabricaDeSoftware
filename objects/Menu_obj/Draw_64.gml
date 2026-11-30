@@ -1,6 +1,6 @@
 	//x e y iniciais dos textos
 	var _x1			= 100;
-	var _y1			= 240;
+	var _y1			= 300;
 	
 	//variaves para desnhar as opções
 	var _fonteMenu			= fnt_fonteMenu;
@@ -82,12 +82,7 @@ if(menuPrincipal){
 							global.roomDest = Jogo;
 					
 					break;
-					case(1):
-						desaparecendoMenu = 1;
-							var _transic = instance_create_layer(x, y, "Transicao", Transicao_obj);	
-							global.roomDest = Configuracoes;
-					break;
-					case(2):	//Sair
+					case(1):	//Sair
 					
 						game_end();
 					

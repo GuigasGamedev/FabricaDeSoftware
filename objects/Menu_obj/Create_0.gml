@@ -183,7 +183,7 @@ controleParalax = function(){
 #region Variaveis
 
 //Array de opcoes e index de escolha
-opcoes				= ["Jogar", "Opções", "Sair"];
+opcoes				= ["Jogar", "Sair"];
 index				= 0;
 
 //numero de opcoes
